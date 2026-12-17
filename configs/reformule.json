@@ -1,0 +1,6 @@
+{
+  "nom_version": "reformule",
+  "modele": "llama3.2:1b",
+  "prompt_fichier": "prompts/reformule.txt",
+  "seuil_tolerance": 5
+}

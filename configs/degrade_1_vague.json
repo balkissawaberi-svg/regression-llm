@@ -1,0 +1,6 @@
+{
+  "nom_version": "degrade_1_vague",
+  "modele": "llama3.2:1b",
+  "prompt_fichier": "prompts/degrade_1_vague.txt",
+  "seuil_tolerance": 5
+}

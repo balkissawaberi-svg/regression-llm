@@ -1,0 +1,6 @@
+{
+  "nom_version": "degrade_3_refus",
+  "modele": "llama3.2:1b",
+  "prompt_fichier": "prompts/degrade_3_refus.txt",
+  "seuil_tolerance": 5
+}

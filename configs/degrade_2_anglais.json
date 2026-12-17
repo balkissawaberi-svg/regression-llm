@@ -1,0 +1,6 @@
+{
+  "nom_version": "degrade_2_anglais",
+  "modele": "llama3.2:1b",
+  "prompt_fichier": "prompts/degrade_2_anglais.txt",
+  "seuil_tolerance": 5
+}

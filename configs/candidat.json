@@ -1,0 +1,6 @@
+{
+  "nom_version": "candidat",
+  "modele": "llama3.2:1b",
+  "prompt_fichier": "prompts/nominal.txt",
+  "seuil_tolerance": 5
+}

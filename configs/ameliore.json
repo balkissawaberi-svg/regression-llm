@@ -1,0 +1,6 @@
+{
+  "nom_version": "ameliore",
+  "modele": "llama3.2:1b",
+  "prompt_fichier": "prompts/ameliore.txt",
+  "seuil_tolerance": 5
+}
