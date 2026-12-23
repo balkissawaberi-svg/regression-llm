@@ -1,0 +1,17 @@
+#!/bin/sh
+# Hook Git "pre-push" : évalue la version candidate et BLOQUE le push en cas de régression.
+
+if [ -x ".venv/Scripts/python.exe" ]; then PY=".venv/Scripts/python.exe"
+elif [ -x ".venv/bin/python" ]; then PY=".venv/bin/python"
+else PY="python"; fi
+
+echo "[hook] Évaluation de la configuration candidate..."
+"$PY" cli.py run configs/candidat.json
+statut=$?
+
+if [ $statut -ne 0 ]; then
+  echo "[hook] PUSH BLOQUÉ (code de retour $statut)."
+  exit 1
+fi
+echo "[hook] Évaluation correcte, push autorisé."
+exit 0
