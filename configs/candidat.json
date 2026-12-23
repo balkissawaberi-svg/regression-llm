@@ -1,6 +1,6 @@
 {
   "nom_version": "candidat",
   "modele": "llama3.2:1b",
-  "prompt_fichier": "prompts/degrade_1_vague.txt",
+  "prompt_fichier": "prompts/ameliore.txt",
   "seuil_tolerance": 5
 }
